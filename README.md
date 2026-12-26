@@ -6,32 +6,9 @@
 
 Hi, I'm **Emmanuel Nneji (Nuel)**, a Full-Stack Developer and Computer Science undergraduate in Nigeria. I focus on Cloud Engineering, DevOps and SRE, and I'm heading toward Cloud / Platform Engineering.
 
-<table>
-<tr>
-<td width="45%" valign="top">
-<img src="assets/ascii-portrait.gif" alt="Animated ASCII portrait of Nuel with a wave flowing through the characters" width="100%">
-</td>
-<td width="55%" valign="top">
-
-```yaml
-nuel@developer
---------------
-Name:       Emmanuel Nneji
-Alias:      Nuel
-OS:         Windows 11
-Location:   Nigeria
-Education:  B.Sc. Computer Science
-Status:     Undergraduate
-
-Role:       Full-Stack Developer
-Focus:      Cloud Engineering, DevOps & SRE
-Direction:  Cloud / Platform Engineering
-Currently:  Building scalable systems
-```
-
-</td>
-</tr>
-</table>
+<a href="assets/dashboard.gif">
+  <img src="assets/dashboard.gif" alt="Terminal profile of Emmanuel Nneji (Nuel), Full-Stack Developer focused on Cloud Engineering, DevOps and SRE, with an animated ASCII portrait" width="100%">
+</a>
 
 ## `$ ls ./stack`
 
